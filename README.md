@@ -53,16 +53,16 @@
 
   <!-- QUICK NAVIGATION LINKS -->
   <p align="center">
-    <a href="#-live-production-website--cloud-deployment-architecture"><b>🌐 Live Site & Architecture</b></a> &nbsp;•&nbsp;
-    <a href="#-autonomous-ai-ecosystem-dual-agents"><b>🤖 AI Ecosystem</b></a> &nbsp;•&nbsp;
-    <a href="#-system-authentication--access-control"><b>🔑 Authentication & Admin</b></a> &nbsp;•&nbsp;
-    <a href="#-api-keys--environment-variables-setup"><b>⚙️ API Keys Setup</b></a> &nbsp;•&nbsp;
-    <a href="#-quick-start--installation"><b>🚀 Quick Start</b></a>
+    <a href="#live-site"><b>🌐 Live Site & Architecture</b></a> &nbsp;•&nbsp;
+    <a href="#ai-ecosystem"><b>🤖 AI Ecosystem</b></a> &nbsp;•&nbsp;
+    <a href="#auth-admin"><b>🔑 Authentication & Admin</b></a> &nbsp;•&nbsp;
+    <a href="#api-keys"><b>⚙️ API Keys Setup</b></a> &nbsp;•&nbsp;
+    <a href="#quick-start"><b>🚀 Quick Start</b></a>
     <br />
-    <a href="#-database-setup-local-ssms--cloud"><b>🗄️ Database Setup</b></a> &nbsp;•&nbsp;
-    <a href="#-cloud-deployment-guide-monsteraspnet"><b>☁️ Cloud Deployment Guide</b></a> &nbsp;•&nbsp;
-    <a href="#-complete-project-structure"><b>📂 Project Structure</b></a> &nbsp;•&nbsp;
-    <a href="#-author"><b>👨‍💻 Author</b></a>
+    <a href="#database-setup"><b>🗄️ Database Setup</b></a> &nbsp;•&nbsp;
+    <a href="#cloud-deployment"><b>☁️ Cloud Deployment Guide</b></a> &nbsp;•&nbsp;
+    <a href="#project-structure"><b>📂 Project Structure</b></a> &nbsp;•&nbsp;
+    <a href="#author"><b>👨‍💻 Author</b></a>
   </p>
 
   <br />
@@ -84,6 +84,7 @@
 
 <br />
 
+<a id="ai-ecosystem"></a>
 ## 🤖 Autonomous AI Ecosystem (Dual Agents)
 
 NGEOS features a complete, production-grade **Python-powered Autonomous AI Ecosystem** integrated directly with the ASP.NET Core platform:
@@ -116,6 +117,7 @@ NGEOS features a complete, production-grade **Python-powered Autonomous AI Ecosy
 
 <br />
 
+<a id="live-site"></a>
 ## 🌐 Live Production Website & Cloud Deployment Architecture
 
 The production version of **NGEOS** is actively deployed, publicly accessible worldwide with high availability, enterprise DDoS protection, Let's Encrypt 256-bit SSL encryption, and high-performance MS SQL database hosting:
@@ -151,6 +153,7 @@ The production version of **NGEOS** is actively deployed, publicly accessible wo
 
 <br />
 
+<a id="auth-admin"></a>
 ## 🔑 System Authentication & Access Control
 
 <br />
@@ -224,6 +227,7 @@ There is **no pre-fixed or demo user account**. All donors, volunteers, and huma
 
 <br />
 
+<a id="api-keys"></a>
 ## ⚙️ API Keys & Environment Variables Setup
 
 NGEOS supports a secure zero-commit architecture. All secret API keys, payment tokens, and mail credentials are kept in a root-level `.env` file (protected by `.gitignore`) or in `appsettings.json`.
@@ -310,6 +314,7 @@ PAYFAST_SECURED_KEY=your_secured_key
 
 <br />
 
+<a id="database-setup"></a>
 ## 🗄️ Database Setup (Local SSMS & Cloud)
 
 <br />
@@ -335,6 +340,7 @@ PAYFAST_SECURED_KEY=your_secured_key
 
 <br />
 
+<a id="cloud-deployment"></a>
 ## ☁️ Cloud Deployment Guide (MonsterASP.NET)
 
 This section documents **how NGEOS was deployed** and provides the complete procedure for deploying or updating production releases on the **MonsterASP.NET** cloud platform.
@@ -408,6 +414,7 @@ Compress-Archive -Path 'publish\*' -DestinationPath 'NGEOS_Deploy_Fast.zip' -For
 
 <br />
 
+<a id="quick-start"></a>
 ## 🚀 Quick Start & Installation
 
 <br />
@@ -515,6 +522,7 @@ The Admin Center at `/Admin` is built with a touch-first architecture:
 
 <br />
 
+<a id="project-structure"></a>
 ## 📂 Complete Project Structure
 
 <br />
@@ -579,6 +587,7 @@ NGEOS/
 
 <br />
 
+<a id="author"></a>
 ## 👨‍💻 Author
 
 <br />
