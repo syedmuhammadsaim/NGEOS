@@ -55,11 +55,11 @@
   <p align="center">
     <a href="#-live-production-website--cloud-deployment-architecture"><b>🌐 Live Site & Architecture</b></a> &nbsp;•&nbsp;
     <a href="#-autonomous-ai-ecosystem-dual-agents"><b>🤖 AI Ecosystem</b></a> &nbsp;•&nbsp;
-    <a href="#-system-authentication--credentials"><b>🔑 Authentication & Admin</b></a> &nbsp;•&nbsp;
-    <a href="#%EF%B8%8F-api-keys--environment-variables-setup"><b>⚙️ API Keys Setup</b></a> &nbsp;•&nbsp;
+    <a href="#-system-authentication--access-control"><b>🔑 Authentication & Admin</b></a> &nbsp;•&nbsp;
+    <a href="#-api-keys--environment-variables-setup"><b>⚙️ API Keys Setup</b></a> &nbsp;•&nbsp;
     <a href="#-quick-start--installation"><b>🚀 Quick Start</b></a>
     <br />
-    <a href="#%EF%B8%8F-database-setup-local-ssms--cloud"><b>🗄️ Database Setup</b></a> &nbsp;•&nbsp;
+    <a href="#-database-setup-local-ssms--cloud"><b>🗄️ Database Setup</b></a> &nbsp;•&nbsp;
     <a href="#-cloud-deployment-guide-monsteraspnet"><b>☁️ Cloud Deployment Guide</b></a> &nbsp;•&nbsp;
     <a href="#-complete-project-structure"><b>📂 Project Structure</b></a> &nbsp;•&nbsp;
     <a href="#-author"><b>👨‍💻 Author</b></a>
