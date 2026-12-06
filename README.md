@@ -29,6 +29,10 @@
       <img src="https://img.shields.io/badge/GitHub-Repo_Synced-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo" />
     </a>
     &nbsp;
+    <a href="https://code-scope-production.up.railway.app" target="_blank">
+      <img src="https://img.shields.io/badge/%F0%9F%94%8D_CODE--SCOPE-Live_App-15803D?style=for-the-badge&logo=fastapi&logoColor=white" alt="CODE-SCOPE Live App" />
+    </a>
+    &nbsp;
     <a href="llms.txt">
       <img src="https://img.shields.io/badge/llms.txt-AI_Ready-FF5722?style=for-the-badge&logo=markdown&logoColor=white" alt="llms.txt" />
     </a>
@@ -597,6 +601,7 @@ NGEOS/
 * **GitHub:** [@syedmuhammadsaim](https://github.com/syedmuhammadsaim)
 * **Email:** syedmuhammadsaim.contact@gmail.com
 * **Repository:** [syedmuhammadsaim/NGEOS](https://github.com/syedmuhammadsaim/NGEOS)
+* **🔍 More Projects:** [CODE-SCOPE — Live Project Intelligence App](https://code-scope-production.up.railway.app)
 * **Status:** Verified Active Production Platform
 * **Contributions:** Open to Pull Requests, Code Reviews & Community Discussions
 
