@@ -10,11 +10,11 @@
   <br />
 
   <p align="center">
-    Empowering underprivileged communities worldwide across <b>Education</b>, <b>Clean Water</b>, <b>Healthcare</b>, <b>Food Relief</b>, <b>Zakat Management</b>, and <b>Women Empowerment</b>.
+    🔗 <b>Live:</b> <a href="https://ngeos.runasp.net">ngeos.runasp.net</a>
   </p>
 
   <p align="center">
-    🔗 <b>Live:</b> <a href="https://ngeos.runasp.net">ngeos.runasp.net</a>
+    Empowering underprivileged communities worldwide across <b>Education</b>, <b>Clean Water</b>, <b>Healthcare</b>, <b>Food Relief</b>, <b>Zakat Management</b>, and <b>Women Empowerment</b>.
   </p>
 
   <br />
