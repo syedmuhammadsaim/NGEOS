@@ -605,7 +605,6 @@ NGEOS/
 * **GitHub:** [@syedmuhammadsaim](https://github.com/syedmuhammadsaim)
 * **Email:** syedmuhammadsaim.contact@gmail.com
 * **Repository:** [syedmuhammadsaim/NGEOS](https://github.com/syedmuhammadsaim/NGEOS)
-* **🔍 More Projects:** [CODE-SCOPE — Live Project Intelligence App](https://code-scope-production.up.railway.app)
 * **Status:** Verified Active Production Platform
 * **Contributions:** Open to Pull Requests, Code Reviews & Community Discussions
 
